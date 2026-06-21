@@ -1,0 +1,21 @@
+export const SCENE_CONFIG = {
+  corridorLength: 100,
+  corridorWidth: 4,
+  corridorHeight: 3.5,
+  pillarSpacing: 3,
+  lanternSpacing: 2.5,
+  lanternSidesCount: 20,
+  palaceLanternCount: 10,
+  playerHeight: 1.7,
+  playerMoveSpeed: 4,
+  lanternSwingSpeed: 1.2,
+  lanternSwingAmplitude: 0.06,
+  colors: {
+    woodDark: '#3E2723',
+    woodLight: '#5D4037',
+    lanternRed: '#C8102E',
+    lanternGold: '#FFB347',
+    warmLight: '#FF8C42',
+    groundStone: '#4A3728',
+  },
+} as const
